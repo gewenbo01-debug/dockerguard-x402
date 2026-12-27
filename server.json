@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/dockerguard-x402",
+  "description": "Dockerfile & docker-compose.yml supply-chain, layer-secret & escape firewall via x402 ($0.002).",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/dockerguard-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dockerguard.psyverse.fun/mcp"
+    }
+  ]
+}
