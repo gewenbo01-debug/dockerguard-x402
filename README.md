@@ -2,6 +2,8 @@
 
 Deterministic sub-5ms `Dockerfile`, `docker-compose.yml` & `.dockerignore` supply-chain, OCI layer-secret & container-escape firewall via Base USDC x402 (`$0.002–$0.003`), Remote/Stdio MCP, and `$19` MIT kit.
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-dockerguard-x402-953ab097/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-dockerguard-x402-953ab097)
+
 ## Links
 
 - **Live:** [dockerguard.psyverse.fun](https://dockerguard.psyverse.fun)
