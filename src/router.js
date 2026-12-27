@@ -455,7 +455,14 @@ export async function routeRequest(req, res) {
             filename: "Dockerfile",
           },
           requiredParams: ["dockerfile"],
-          outputExample: getSampleHardenPlan("root_secret_bake_dockerfile"),
+          outputExample: {
+            ok: true,
+            dockerfileAudit: { verdict: "BLOCK", grade: "F", riskScore: 70, findingsCount: 4 },
+            patches: {
+              hardenedDockerfile: "FROM node:20.18.1-alpine@sha256:c13b26...\nUSER 10001:10001\n",
+              hardenedDockerignore: ".git\n.env\n.env.*\n*.pem\n",
+            },
+          },
         },
         validateInput: () => validateContainerInput(body),
         runner: async () =>
